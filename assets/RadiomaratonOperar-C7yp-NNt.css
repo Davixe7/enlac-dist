@@ -1,0 +1,18 @@
+
+th {
+  text-align: left;
+}
+.required-label::after {
+  content: ' *';
+  color: red;
+}
+
+th[data-v-09a04680] {
+  text-align: left;
+  vertical-align: middle;
+  width: 40%;
+}
+.required-label[data-v-09a04680]::after {
+  content: ' *';
+  color: red;
+}
